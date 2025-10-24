@@ -1,0 +1,38 @@
+﻿<Window x:Class="NguyenHoangNgocChauWPF.Views.AdminWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        
+        xmlns:vm="clr-namespace:NguyenHoangNgocChauWPF.ViewModels"
+        xmlns:views="clr-namespace:NguyenHoangNgocChauWPF.Views"
+        
+        Title="Admin Dashboard" Height="600" Width="1000">
+    <Window.Resources>
+        
+        <DataTemplate DataType="{x:Type vm:CustomerViewModel}">
+            <views:CustomerManagementWindow/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:RoomViewModel}">
+            <views:RoomManagementView/>
+        </DataTemplate>
+        <DataTemplate DataType="{x:Type vm:BookingViewModel}">
+            <views:BookingManagementView/>
+        </DataTemplate>
+    </Window.Resources>
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="200"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0" Background="LightGray">
+            <Button Content="Customers" Command="{Binding ShowCustomersCommand}" Height="35"/>
+            <Button Content="Rooms" Command="{Binding ShowRoomsCommand}" Height="35"/>
+            <Button Content="Bookings" Command="{Binding ShowBookingsCommand}" Height="35"/>
+            <Button Content="Logout" 
+        Command="{Binding LogoutCommand}" 
+         Height="35"
+        />
+        </StackPanel>
+
+        <ContentControl Grid.Column="1" Content="{Binding CurrentView}"/>
+    </Grid>
+</Window>

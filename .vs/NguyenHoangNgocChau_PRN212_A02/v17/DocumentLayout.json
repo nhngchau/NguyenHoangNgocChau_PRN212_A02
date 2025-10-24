@@ -1,0 +1,833 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\adminwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\adminwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\customerdashboardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\customerdashboardwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\customerdashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\customerdashboardwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\bookingmanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\bookingmanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\bookingmanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\bookingmanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\bookinghistoryview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\bookinghistoryview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\bookinghistoryview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\bookinghistoryview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\roommanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\roommanagementview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\roommanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\roommanagementview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\customermanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\customermanagementwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\customermanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\customermanagementwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\bookinghistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\bookinghistoryviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\roomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\customerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\bookingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\adminviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\profileviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\addeditroomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\addeditroomviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\addeditcustomerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\addeditcustomerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\viewmodels\\customerdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\viewmodels\\customerdashboardviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\loginwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\loginwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\roommanagementview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\roommanagementview.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\profileview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\profileview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\addeditroomwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\addeditroomwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\addeditcustomerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\addeditcustomerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\addeditbookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\addeditbookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\views\\addeditbookingwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\views\\addeditbookingwindow.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\nguyenhoangngocchauwpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\nguyenhoangngocchauwpf.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\nguyenhoangngocchauwpf\\app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{D611E4AD-3C84-4553-819D-6AED762E5EA9}|NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj|solutionrelative:nguyenhoangngocchauwpf\\app.xaml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\dataaccess\\roomtypedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\roomtypedao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\dataaccess\\roomdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\roomdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\businessobject\\roominformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|solutionrelative:businessobject\\roominformation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\businessobject\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|solutionrelative:businessobject\\roomtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\businessobject\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|solutionrelative:businessobject\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\businessobject\\bookingreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|solutionrelative:businessobject\\bookingreservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\businessobject\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0476FE4B-F014-4FE4-B93F-02C901BDDA60}|BusinessObject\\BusinessObject.csproj|solutionrelative:businessobject\\bookingdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\dataaccess\\fuminihotelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\fuminihotelcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\dataaccess\\customerdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\customerdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\dataaccess\\bookingdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C7990F9-37BD-458F-A8F7-AA376E2FB624}|DataAccess\\DataAccess.csproj|solutionrelative:dataaccess\\bookingdao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E52029-78DF-493E-989D-F28662E5DC1B}|Repository\\Repository.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\repository\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E52029-78DF-493E-989D-F28662E5DC1B}|Repository\\Repository.csproj|solutionrelative:repository\\bookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24E52029-78DF-493E-989D-F28662E5DC1B}|Repository\\Repository.csproj|d:\\prn212\\nguyenhoangngocchau_se1623_a02\\repository\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24E52029-78DF-493E-989D-F28662E5DC1B}|Repository\\Repository.csproj|solutionrelative:repository\\ibookingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T12:25:27.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AdminWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\AdminWindow.xaml.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAADgvwsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:25:40.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:51:39.95Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CustomerDashboardWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T11:47:30.784Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CustomerDashboardWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\CustomerDashboardWindow.xaml.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvwsAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:47:58.547Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BookingManagementView.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:51:20.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BookingHistoryView.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T12:06:20.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BookingManagementView.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\BookingManagementView.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:36:37.837Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RoomManagementView.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:37:29.437Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BookingHistoryView.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\BookingHistoryView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:06:57.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RoomManagementView.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:50:48.164Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CustomerManagementWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:50:33.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\App.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\App.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\App.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:47:37.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:30:24.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CustomerManagementWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\CustomerManagementWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABEAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:36:59.808Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "BookingHistoryViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\BookingHistoryViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\BookingHistoryViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\BookingHistoryViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\BookingHistoryViewModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvxYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:11:47.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAAwGUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:57:47.232Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProfileViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\ProfileViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\ProfileViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\ProfileViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\ProfileViewModel.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAADYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T11:52:34.032Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AdminViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\AdminViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\AdminViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\AdminViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\AdminViewModel.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAAACgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:22:46.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RoomViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\RoomViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\RoomViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\RoomViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\RoomViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:40:11.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BookingViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\BookingViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\BookingViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\BookingViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\BookingViewModel.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAFUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:38:56.398Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CustomerViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\CustomerViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\CustomerViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\CustomerViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\CustomerViewModel.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAADkAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:39:29.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddEditRoomViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\AddEditRoomViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\AddEditRoomViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\AddEditRoomViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\AddEditRoomViewModel.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEEAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:38:12.778Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddEditCustomerViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\AddEditCustomerViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\AddEditCustomerViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\AddEditCustomerViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\AddEditCustomerViewModel.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAEcAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:37:45.478Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CustomerDashboardViewModel.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\CustomerDashboardViewModel.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\ViewModels\\CustomerDashboardViewModel.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\ViewModels\\CustomerDashboardViewModel.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\ViewModels\\CustomerDashboardViewModel.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAYwEEAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:09:01.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:37:06.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "RoomManagementView.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\RoomManagementView.xaml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:37:34.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ProfileView.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\ProfileView.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\ProfileView.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\ProfileView.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\ProfileView.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:37:27.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddEditRoomWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditRoomWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\AddEditRoomWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditRoomWindow.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\AddEditRoomWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:36:32.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:00:15.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "AddEditCustomerWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditCustomerWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\AddEditCustomerWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditCustomerWindow.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\AddEditCustomerWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:36:23.122Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "AddEditBookingWindow.xaml.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:36:13.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AddEditBookingWindow.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\Views\\AddEditBookingWindow.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:36:16.77Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "NguyenHoangNgocChauWPF.csproj",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\NguyenHoangNgocChauWPF.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T15:36:01.303Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\AssemblyInfo.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\AssemblyInfo.cs",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:35:50.188Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\appsettings.json",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\appsettings.json",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\appsettings.json",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-24T15:35:48.048Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "App.xaml",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\App.xaml",
+              "RelativeDocumentMoniker": "NguyenHoangNgocChauWPF\\App.xaml",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\NguyenHoangNgocChauWPF\\App.xaml",
+              "RelativeToolTip": "NguyenHoangNgocChauWPF\\App.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-24T15:35:45.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "RoomTypeDAO.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\RoomTypeDAO.cs",
+              "RelativeDocumentMoniker": "DataAccess\\RoomTypeDAO.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\RoomTypeDAO.cs",
+              "RelativeToolTip": "DataAccess\\RoomTypeDAO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:35:35.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "RoomDAO.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\RoomDAO.cs",
+              "RelativeDocumentMoniker": "DataAccess\\RoomDAO.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\RoomDAO.cs",
+              "RelativeToolTip": "DataAccess\\RoomDAO.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEUAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:35:26.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "DataAccess.csproj",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\DataAccess.csproj",
+              "RelativeDocumentMoniker": "DataAccess\\DataAccess.csproj",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\DataAccess.csproj",
+              "RelativeToolTip": "DataAccess\\DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-24T15:35:03.697Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "RoomInformation.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\RoomInformation.cs",
+              "RelativeDocumentMoniker": "BusinessObject\\RoomInformation.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\RoomInformation.cs",
+              "RelativeToolTip": "BusinessObject\\RoomInformation.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:33:53.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RoomType.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\RoomType.cs",
+              "RelativeDocumentMoniker": "BusinessObject\\RoomType.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\RoomType.cs",
+              "RelativeToolTip": "BusinessObject\\RoomType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:33:52.416Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\Customer.cs",
+              "RelativeDocumentMoniker": "BusinessObject\\Customer.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\Customer.cs",
+              "RelativeToolTip": "BusinessObject\\Customer.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:33:50.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BookingReservation.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\BookingReservation.cs",
+              "RelativeDocumentMoniker": "BusinessObject\\BookingReservation.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\BookingReservation.cs",
+              "RelativeToolTip": "BusinessObject\\BookingReservation.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:33:46.417Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "BookingDetail.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\BookingDetail.cs",
+              "RelativeDocumentMoniker": "BusinessObject\\BookingDetail.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\BusinessObject\\BookingDetail.cs",
+              "RelativeToolTip": "BusinessObject\\BookingDetail.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T15:33:42.157Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "FUMiniHotelContext.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\FUMiniHotelContext.cs",
+              "RelativeDocumentMoniker": "DataAccess\\FUMiniHotelContext.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\FUMiniHotelContext.cs",
+              "RelativeToolTip": "DataAccess\\FUMiniHotelContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:52:26.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "CustomerDAO.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\CustomerDAO.cs",
+              "RelativeDocumentMoniker": "DataAccess\\CustomerDAO.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\CustomerDAO.cs",
+              "RelativeToolTip": "DataAccess\\CustomerDAO.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAAEgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T14:52:18.758Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "BookingDAO.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\BookingDAO.cs",
+              "RelativeDocumentMoniker": "DataAccess\\BookingDAO.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\DataAccess\\BookingDAO.cs",
+              "RelativeToolTip": "DataAccess\\BookingDAO.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAEUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:04:36.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "BookingRepository.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\Repository\\BookingRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\BookingRepository.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\Repository\\BookingRepository.cs",
+              "RelativeToolTip": "Repository\\BookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:07:54.492Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "IBookingRepository.cs",
+              "DocumentMoniker": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\Repository\\IBookingRepository.cs",
+              "RelativeDocumentMoniker": "Repository\\IBookingRepository.cs",
+              "ToolTip": "D:\\PRN212\\NguyenHoangNgocChau_SE1623_A02\\Repository\\IBookingRepository.cs",
+              "RelativeToolTip": "Repository\\IBookingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T12:05:14.317Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

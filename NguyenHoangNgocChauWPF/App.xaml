@@ -1,0 +1,10 @@
+﻿<Application x:Class="NguyenHoangNgocChauWPF.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:NguyenHoangNgocChauWPF"
+           Startup="Application_Startup"
+             ShutdownMode="OnLastWindowClose">
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
